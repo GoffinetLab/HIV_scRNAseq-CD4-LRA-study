@@ -58,4 +58,4 @@ obj <- FindClusters(obj, resolution = 1, cluster.name = "rpca_clusters")
 
 obj <- RunUMAP(obj, reduction = "integrated.rpca", dims = 1:30, reduction.name = "umap.rpca")
 
-saveRDS(object = obj, file = "int/cd4_all.int.rpca.rds")
+saveRDS(object = obj, file = "int/cd4_all.int.rpca2.rds")

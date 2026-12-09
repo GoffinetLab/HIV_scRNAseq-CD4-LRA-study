@@ -7,7 +7,7 @@ library(DESeq2)
 #-------------------------------------------------------------------
 
 # read data
-cd4 = readRDS("cd4_all.int.rpca.ct.rds")
+cd4 = readRDS("cd4_all.int.rpca2.ct.rds")
 
 # extract meta data
 meta = cd4@meta.data

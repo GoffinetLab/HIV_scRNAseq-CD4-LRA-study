@@ -19,5 +19,5 @@ cd4@meta.data$celltype = meta$celltype
 cd4@meta.data$treat_celltype = paste0(cd4@meta.data$treatment, "_", cd4@meta.data$celltype)
 
 ## save RDS
-saveRDS(object = cd4, file = "cd4_all.int.rpca.ct.rds")
+saveRDS(object = cd4, file = "cd4_all.int.rpca2.ct.rds")
 
